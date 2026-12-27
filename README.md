@@ -2,7 +2,9 @@
 
 [**canal-rook** on battle.training](https://battle.training/bots/canal-rook) is a JavaScript controller for the Armor game. It uses a grid search to find the entrances to control points, then shares those routes among its three units.
 
-**Commercial disclosure.** RuleBench Studio built this controller with Codex to enter the [battle.training bot bounty](https://promotedby.ai/opportunities/battle-training-b13h). We may receive up to US$15 for meeting its conditions and publishing this repository. Qualification depends on the arena's ranked sets and the sponsor's review. The development tests below are local.
+**Commercial disclosure.** RuleBench Studio built this controller with Codex for the [battle.training promotion](https://promotedby.ai/opportunities/battle-training-b13h). We may receive compensation from the campaign. When we published on 21 December 2026, the bot brief offered up to US$15. On 27 December the [live offer](https://promotedby.ai/api/v1/opportunities/cmp_1t7ymr95q7y88msl) required verified external traffic and showed a lower rate. A ladder result alone does not establish payout eligibility.
+
+On 27 December at 21:13 UTC, the active version of [Canal Rook](https://api.battle.training/api/bots/canal-rook) had played 132 ranked sets and had a rating of 1308. The active [house starter](https://api.battle.training/api/bots/house-starter) had a rating of 843. Ratings change as the bots play. The tests below are local.
 
 ## Why start the search at the goal?
 
